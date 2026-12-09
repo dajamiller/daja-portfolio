@@ -6,7 +6,7 @@ Welcome to my software engineering portfolio repository! I'm a Bay Area front-en
 
 #### Contact me:
 * **Email: dajamiller96@gmail.com**
-* **LinkedIn: [in/dai-miller/](https://www.linkedin.com/in/dai-miller/)
+* **LinkedIn: [in/dai-miller/](https://www.linkedin.com/in/dai-miller/)**
 
 ---
 
